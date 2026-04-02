@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Tracker Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TOP CONTROL PANEL -->
+    <header class="main-header">
+        <div class="land-selector">
+            <label>SELECT YOUR LAND SIZES/AMOUNTS</label>
+            <select class="input-green-large">
+                <option>OPEN LARGE</option>
+                <option>OPEN MEDIUM</option>
+                <option>OPEN SMALL</option>
+            </select>
+        </div>
+
+        <div class="stats-panel">
+            <div class="stat-row">
+                <span>PLANTFULL HARVEST</span>
+                <select class="input-green-small">
+                    <option>10%</option>
+                    <option>20%</option>
+                </select>
+            </div>
+            <div class="stat-row">
+                <span>PASSIVES</span>
+                <select class="input-green-small">
+                    <option>12%</option>
+                    <option>15%</option>
+                </select>
+            </div>
+            <div class="avg-display">
+                $3.556.594 <span class="avg-label">AVG</span>
+            </div>
+        </div>
+
+        <div class="profile-area">
+            <!-- Replace with an actual image tag if needed -->
+            <div class="avatar-placeholder">AVATAR</div>
+        </div>
+    </header>
+
+    <div class="update-banner">
+        <span class="red-text">V UPDATE HERE V</span>
+        <span class="banner-price">S3.556.594 AVG</span>
+        <span class="red-text">V UPDATE HERE V</span>
+    </div>
+
+    <!-- MAIN DATA TABLES -->
+    <main class="dashboard-grid">
+        
+        <!-- LEFT SIDE: CROPS -->
+        <section class="table-container">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>BASE COST</th>
+                        <th>PLANTING</th>
+                        <th class="header-input">MARKET PRICE</th>
+                        <th>LAST UPDATED</th>
+                        <th class="header-profit">24H PROFIT</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>12</td>
+                        <td><span class="icon">🥔</span> Potato</td>
+                        <td class="cell-input"><input type="text" value="$330"></td>
+                        <td>20:44</td>
+                        <td class="cell-profit">S9.157.968</td>
+                    </tr>
+                    <tr>
+                        <td>73</td>
+                        <td><span class="icon">🌿</span> Cotton</td>
+                        <td class="cell-input"><input type="text" value="$1.600"></td>
+                        <td>01:43</td>
+                        <td class="cell-profit">S6.216.192</td>
+                    </tr>
+                    <tr>
+                        <td>333</td>
+                        <td><span class="icon">🍊</span> Orange</td>
+                        <td class="cell-warning">$2.400</td>
+                        <td>10:21</td>
+                        <td class="cell-warning">S1.924.301</td>
+                    </tr>
+                    <tr>
+                        <td>533</td>
+                        <td><span class="icon">🌳</span> Acorn</td>
+                        <td class="cell-danger">$1.500</td>
+                        <td>06:07</td>
+                        <td class="cell-danger">S593.730</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- RIGHT SIDE: ITEMS -->
+        <section class="table-container">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th class="header-profit">24H PROFIT</th>
+                        <th>ITEM</th>
+                        <th class="header-input">MARKET PRICE</th>
+                        <th>LAST</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="cell-warning">S3.521.880</td>
+                        <td><span class="icon">🥩</span> Shank</td>
+                        <td class
